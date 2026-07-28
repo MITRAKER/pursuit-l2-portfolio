@@ -31,5 +31,5 @@ Key Notes & Scope:
   - Solution Focus: An explicit, explainable daily priority action list (the "Observe-Decide-Act" framework).
   - Excluded from V1: Dialers, bulk texting, nationwide data, opaque black-box AI scores.- https://github.com/MITRAKER/PROPERTY-OS)
   
-https://docs.google.com/document/d/1btLk3h4XQVSBJ1hPsMSgtodGvOAOq3UXumpHEr8wNfg/edit?usp=sharing (Building a minimal clone of Buttondown. Phase 1 focuses on the core double opt-in verification loop 
+https://frontend-orcin-chi-11.vercel.app/ (Building a minimal clone of Buttondown. Phase 1 focuses on the core double opt-in verification loop 
 (Submit -->Token Email -->Confirm --> Active List) for a single user type (Writers). Phase 2 introduces a net-new feature: customizable post-confirmation landing pages to turn user validation moments into marketing opportunities.- https://github.com/MITRAKER/buttondown-clone)
